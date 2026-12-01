@@ -16,7 +16,8 @@
   <a href="#-cheat-sheet">Cheat sheet</a> ·
   <a href="#-flyers">Flyers</a> ·
   <a href="#-logos">Logos</a> ·
-  <a href="#-building-and-contributing">Build &amp; contribute</a>
+  <a href="#-building-and-contributing">Build &amp; contribute</a> ·
+  <a href="#-licence">Licence</a>
 </p>
 
 ---
@@ -166,3 +167,11 @@ LaTeX build files (`*.aux`, `*.log`, …) are ignored by git. The images in [`pr
 
 Ideas, corrections, translations and new material are very welcome: open an issue or a pull request.
 Together, let's make the lighthouse shine further! 🗼
+
+---
+
+## 📜 Licence
+
+The material in this repository is under the [MIT licence](LICENSE), as Pharo is: use, adapt and share it for any purpose, keeping the copyright notice. The book covers belong to their books and keep the books' licences.
+
+The Pharo logos may be used to refer to Pharo, including as the icon of software made for Pharo, as long as it does not suggest that the Pharo project made or endorses it.
